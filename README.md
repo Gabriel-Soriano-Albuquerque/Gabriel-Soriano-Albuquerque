@@ -142,27 +142,46 @@ Construir uma carreira na área de Cibersegurança, desenvolvendo soluções vol
 - 💼 LinkedIn: [Gabriel Soriano](https://www.linkedin.com/in/gabriel-soriano-albuquerque-68157b343)
 - 📧 Email: gabrielsorianoalbuquer8716@gmail.com
 
-## 📊 Estatísticas do GitHub
+---
+
+# 📊 Estatísticas do GitHub
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Gabriel-Soriano-Albuquerque&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gabriel-Soriano-Albuquerque&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Gabriel-Soriano-Albuquerque&show_icons=true&theme=tokyonight&rank_icon=github&cache_seconds=1800" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gabriel-Soriano-Albuquerque&layout=compact&theme=tokyonight&cache_seconds=1800" />
 </p>
 
+---
 
-## 🔥 Sequência de Contribuições
+# 🔥 Sequência de Contribuições
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Gabriel-Soriano-Albuquerque&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=Gabriel-Soriano-Albuquerque&theme=tokyonight" />
 </p>
 
+---
 
-## 👀 Visitantes
+# 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Gabriel-Soriano-Albuquerque&theme=tokyonight&no-frame=true&no-bg=true&margin-w=15&margin-h=15" />
+</p>
+
+---
+
+# 📈 Gráfico de Atividades
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Gabriel-Soriano-Albuquerque&theme=tokyo-night&hide_border=true" />
+</p>
+
+---
+
+# 👀 Visitantes
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Gabriel-Soriano-Albuquerque&label=Visualizações&color=0e75b6&style=flat" />
 </p>
-
 
 ---
 
