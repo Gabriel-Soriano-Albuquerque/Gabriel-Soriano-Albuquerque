@@ -1,16 +1,173 @@
-## Hi there 👋
+<p align="center">
+  <img src="LINK_DO_BANNER" alt="Banner" />
+</p>
+# Olá! Eu sou Gabriel Soriano 👋
 
-<!--
-**Gabriel-Soriano-Albuquerque/Gabriel-Soriano-Albuquerque** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> "Transformando conhecimento em soluções para um ambiente digital mais seguro."
 
-Here are some ideas to get you started:
+🔐 Estudante de Cibersegurança focado em Segurança Defensiva (Blue Team), automação com Python e desenvolvimento de ferramentas de segurança.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Atualmente estudo programação, redes, Linux, computação em nuvem e desenvolvimento de soluções voltadas para monitoramento, criação e proteção de sistemas.
+
+---
+
+## Atualmente estudando
+
+- Python
+- PHP
+- JavaScript
+- Linux
+- Redes de Computadores
+- Segurança Web
+- Cloud Computing
+- Docker
+- AWS
+
+---
+
+## 🏆 Certificações
+
+### ✅ Concluídas
+
+- 🛡️ Google Cybersecurity Professional Certificate
+- 📊 Pacote Office Avançado — Fundação Bradesco
+- 💻 Linguagens de Programação e Marcação — Curso em Vídeo
+
+### 📖 Em andamento
+
+- ☁️ AWS Cloud Practitioner
+- 🐳 Docker
+- 🔐 Segurança Web
+
+---
+
+## 💻 Tecnologias
+
+**Linguagens**
+
+- Python
+- PHP
+- JavaScript
+- HTML
+- CSS
+
+**Banco de Dados**
+
+- MySQL
+
+**Ferramentas**
+
+- Git
+- GitHub
+- Docker
+- VS Code
+
+**Sistemas**
+
+- Linux
+
+**Cloud**
+
+- AWS
+
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,php,html,css,mysql,git,github,linux,docker,aws,vscode" />
+</p>
+
+---
+
+## 🎯 Áreas de Interesse
+
+- 🛡️ Blue Team
+- 🌐 Segurança Web
+- 🐧 Linux
+- ☁️ Cloud Security
+- 📊 SIEM
+- 🔍 Análise de Logs
+- 🤖 Automação com Python
+- 🔒 Hardening de Sistemas
+
+---
+
+## 📂 Projetos em Destaque
+
+### 🔐 Sistema de Login Seguro
+
+**Tecnologias:** PHP • MySQL • HTML • CSS • JavaScript
+
+Autenticação de usuários utilizando hash de senhas, sessões seguras e banco de dados MySQL.
+
+---
+
+### 🌐 Clone do Google
+
+**Tecnologias:** HTML • CSS • JavaScript
+
+Reprodução da interface do Google com foco em responsividade e fidelidade ao layout original.
+
+---
+
+### 📱 Clone do TikTok
+
+**Tecnologias:** HTML • CSS • JavaScript • Django
+
+Clone da interface do TikTok integrado a um backend utilizando Django.
+
+---
+
+### 🛡️ Cyber Sentinel *(Em desenvolvimento)*
+
+**Tecnologias:** Python
+
+SIEM simplificado para coleta, monitoramento e análise de eventos de segurança.
+
+---
+
+## 🚧 Atualmente Desenvolvendo
+
+- 🛡️ Cyber Sentinel (SIEM Simplificado)
+- 📚 Estudos para certificações em Cibersegurança
+- ☁️ AWS
+- 🐳 Docker
+
+## 🎯 Objetivo
+
+Construir uma carreira na área de Cibersegurança, desenvolvendo soluções voltadas para monitoramento, automação, análise de vulnerabilidades e proteção de ambientes computacionais.
+
+---
+
+## 📫 Contato
+
+- 💼 LinkedIn: [Gabriel Soriano](https://www.linkedin.com/in/gabriel-soriano-albuquerque-68157b343)
+- 📧 Email: gabrielsorianoalbuquer8716@gmail.com
+
+## 📊 Estatísticas do GitHub
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Gabriel-Soriano-Albuquerque&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gabriel-Soriano-Albuquerque&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+
+## 🔥 Sequência de Contribuições
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Gabriel-Soriano-Albuquerque&theme=tokyonight&hide_border=true" />
+</p>
+
+
+## 👀 Visitantes
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Gabriel-Soriano-Albuquerque&label=Visualizações&color=0e75b6&style=flat" />
+</p>
+
+
+---
+
+<p align="center">
+
+⭐ Sempre aprendendo, construindo projetos e compartilhando conhecimento.
+
+</p>
