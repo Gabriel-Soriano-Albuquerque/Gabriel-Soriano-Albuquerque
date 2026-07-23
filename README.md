@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="LINK_DO_BANNER" alt="Banner" />
+  <img src="https://github.com/user-attachments/assets/af767063-a808-456e-8a9d-3e060e9f258b" alt="Banner" width="100%" />
 </p>
 # Olá! Eu sou Gabriel Soriano 👋
 
