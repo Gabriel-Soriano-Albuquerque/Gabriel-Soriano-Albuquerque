@@ -94,7 +94,7 @@ Atualmente estudo programação, redes, Linux, computação em nuvem e desenvolv
 
 ### 🔐 Sistema de Login Seguro
 
-**Tecnologias:** PHP • MySQL • HTML • CSS • JavaScript
+**Tecnologias:** Python • PHP • MySQL • HTML • CSS • JavaScript
 
 Autenticação de usuários utilizando hash de senhas, sessões seguras e banco de dados MySQL.
 
