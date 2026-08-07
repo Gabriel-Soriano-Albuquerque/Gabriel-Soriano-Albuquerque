@@ -54,6 +54,7 @@ Atualmente estudo programação, redes, Linux, computação em nuvem e desenvolv
 **Banco de Dados**
 
 - MySQL
+- PostgreSQL
 
 **Ferramentas**
 
@@ -65,6 +66,7 @@ Atualmente estudo programação, redes, Linux, computação em nuvem e desenvolv
 **Sistemas**
 
 - Linux
+- -Windows
 
 **Cloud**
 
@@ -92,6 +94,14 @@ Atualmente estudo programação, redes, Linux, computação em nuvem e desenvolv
 
 ## 📂 Projetos em Destaque
 
+### 🛡️ Cyber Sentinel
+
+**Tecnologias:** Python • HTML • CSS • JavaScript • Flask • PostgreSQL • Docker • MITRE ATT&CK
+
+Plataforma SOC/Blue Team para análise de logs, detecção de ameaças, IOCs e alertas de segurança.
+
+---
+
 ### 🔐 Sistema de Login Seguro
 
 **Tecnologias:** Python • PHP • MySQL • HTML • CSS • JavaScript
@@ -100,15 +110,7 @@ Autenticação de usuários utilizando hash de senhas, sessões seguras e banco 
 
 ---
 
-### 🌐 Clone do Google
-
-**Tecnologias:** HTML • CSS • JavaScript
-
-Reprodução da interface do Google com foco em responsividade e fidelidade ao layout original.
-
----
-
-### 📱 Clone do TikTok
+### 📱 Plataforma de Compartilhamento de Vídeos
 
 **Tecnologias:** HTML • CSS • JavaScript • Django
 
@@ -116,17 +118,16 @@ Clone da interface do TikTok integrado a um backend utilizando Django.
 
 ---
 
-### 🛡️ Cyber Sentinel *(Em desenvolvimento)*
+### 🌐 Interface Responsiva de Mecanismo de Busca Web
 
-**Tecnologias:** Python
+**Tecnologias:** HTML • CSS • JavaScript
 
-SIEM simplificado para coleta, monitoramento e análise de eventos de segurança.
+Reprodução da interface do Google com foco em responsividade e fidelidade ao layout original.
 
 ---
 
 ## 🚧 Atualmente Desenvolvendo
 
-- 🛡️ Cyber Sentinel (SIEM Simplificado)
 - 📚 Estudos para certificações em Cibersegurança
 - ☁️ AWS
 - 🐳 Docker
