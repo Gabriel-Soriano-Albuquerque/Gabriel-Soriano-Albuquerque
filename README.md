@@ -110,6 +110,12 @@ Autenticação de usuários utilizando hash de senhas, sessões seguras e banco 
 
 ---
 
+### 🏫 Omega-Edu
+
+##Tecnologias:## Python • PostgreSQL • Flask • JavaScript • HTLM • CSS • Docker
+
+Sistema integrado de gestão escolar com Matrícula, Acadêmico, Financeiro, Portal da família e Site institucional, com RBAC completo e Auditoria
+
 ### 📱 Plataforma de Compartilhamento de Vídeos
 
 **Tecnologias:** HTML • CSS • JavaScript • Django
