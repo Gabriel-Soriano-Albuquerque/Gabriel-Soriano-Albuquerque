@@ -114,7 +114,9 @@ Autenticação de usuários utilizando hash de senhas, sessões seguras e banco 
 
 **Tecnologias:** Python • PostgreSQL • Flask • JavaScript • HTLM • CSS • Docker
 
-Sistema integrado de gestão escolar com Matrícula, Acadêmico, Financeiro, Portal da família e Site institucional, com RBAC completo e Auditoria
+Site no ar: https://colegioomegajangape.com.br/
+
+Sistema integrado de gestão escolar com Matrícula, Acadêmico, Financeiro, Portal da família, Pagamento online, Comunicação e Site institucional, com RBAC completo e Auditoria
 
 ### 📱 Plataforma de Compartilhamento de Vídeos
 
