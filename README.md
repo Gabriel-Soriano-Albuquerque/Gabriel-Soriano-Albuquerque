@@ -22,6 +22,10 @@ Atualmente estudo programação, redes, Linux, computação em nuvem e desenvolv
 - Cloud Computing
 - Docker
 - AWS
+- MITRE ATT&CK
+- RBAC
+- CSRF
+- IOC
 
 ---
 
@@ -150,6 +154,7 @@ Construir uma carreira na área de Cibersegurança, desenvolvendo soluções vol
 
 - 💼 LinkedIn: [Gabriel Soriano](https://www.linkedin.com/in/gabriel-soriano-albuquerque-68157b343)
 - 📧 Email: gabrielsorianoalbuquer8716@gmail.com
+- 📞 Whatzap: +55 (81) 99504-2262
 
 ---
 
